@@ -26,6 +26,7 @@ Everything sits on my home LAN behind an AT&T fiber gateway.
 | Pi-hole DNS (`pihole.home.lan`) | 192.168.1.11 |
 | Backup server (planned) | 192.168.1.12 |
 | Jellyfin (`jellyfin.home.lan`) | 192.168.1.13 |
+| Tailscale subnet router (CT 103) | 192.168.1.14 |
 | Test container (`test01.home.lan`) | 192.168.1.20 |
 
 ## Documentation
@@ -37,7 +38,8 @@ Everything sits on my home LAN behind an AT&T fiber gateway.
 | 03 | [Hardening Proxmox](docs/03-hardening-proxmox.md) | Done |
 | 04 | [Pi-hole and local DNS names](docs/04-pihole.md) | Done |
 | 05 | [Jellyfin media server](docs/05-jellyfin.md) | Done |
-| 06 | Tailscale remote access | Next |
+| 06 | [Tailscale remote access](docs/06-tailscale-remote-access.md) | Done |
+| 07 | Backups with Proxmox Backup Server | Next |
 
 ## Roadmap
 
@@ -46,7 +48,7 @@ Everything sits on my home LAN behind an AT&T fiber gateway.
 2. Security baseline and first VM / container (hardening and first container done)
 3. Pi-hole and local DNS names (done; second Pi-hole for redundancy later)
 4. Jellyfin media server (done, with hardware transcoding)
-5. Tailscale remote access
+5. Tailscale remote access (done; Pi-hole upstream now encrypted)
 6. Backups (Proxmox Backup Server) and monitoring
 7. File storage (Samba, Nextcloud)
 8. Own domain, HTTPS reverse proxy, Vaultwarden
